@@ -461,7 +461,7 @@ EDGE_HOSTS = [
     for h in os.environ.get(
         "EDGE_HOSTS",
         "www.bis.gov:443,www.giannidelprete.it:443,www.blibli.com:443,linear.app:443,"
-        "www.zendesk.com:443,saas.sin.fan:443,cf.777791.xyz:443",
+        "www.zendesk.com:443,saas.sin.fan:443,versantstore.pearson.com:443",
     ).split(",")
     if h.strip()
 ]
